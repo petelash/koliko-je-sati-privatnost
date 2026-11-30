@@ -10,6 +10,7 @@
   h2{font-size:1.15rem;margin:28px 0 6px}
   p,li{margin:6px 0}
   .meta{color:#6b5a75;font-size:.95rem}
+  h3{font-size:1rem;margin:16px 0 4px}
 </style>
 </head>
 <body>
@@ -23,31 +24,57 @@ Kontakt za pitanja o privatnosti: <a href="mailto:marinko.vrbanic@gmail.com">mar
 <h2>O čemu je riječ</h2>
 <p>„Koliko je sati?” je edukativna igra u kojoj djeca uče čitati sat s kazaljkama. Namijenjena je djeci i njihovim roditeljima.</p>
 
-<h2>Koje podatke prikupljamo</h2>
-<p><strong>Nikakve.</strong> Aplikacija nema korisničke račune, ne traži ime, e-mail, dob ni lokaciju, nema oglasa, analitike ni alata za praćenje. Autor ne prima nikakve podatke o djeci ni o roditeljima i ne dijeli ih s trećima.</p>
+<h2>Ukratko</h2>
+<ul>
+  <li>Autor nema poslužitelj za ovu aplikaciju i kroz nju ne prima podatke o djeci ni o roditeljima.</li>
+  <li>Aplikacija nema korisničke račune, oglase ni vlastitu analitiku i ne traži ime, e-mail, dob ni lokaciju.</li>
+  <li>Kod glasovnog odgovaranja i kupnje sudjeluju usluge drugih tvrtki. One mogu obrađivati podatke prema vlastitim pravilima, kako je opisano u nastavku.</li>
+</ul>
 
 <h2>Što se sprema na uređaju</h2>
-<p>Na samom mobitelu spremaju se samo postavke igre: broj skupljenih bombona, odabrana razina, uključenost zvuka i mikrofona te podatak je li otključano glasovno odgovaranje. Ti podaci ne napuštaju uređaj, a brišu se brisanjem aplikacije ili brisanjem njezinih podataka u postavkama mobitela.</p>
+<p>Na mobitelu se spremaju broj skupljenih bombona, odabrana razina, postavke zvuka i mikrofona, naziv usluge prepoznavanja govora koja je zadnja radila te podatak je li glasovno odgovaranje otključano. Aplikacija te podatke ne šalje autoru. Brišu se brisanjem aplikacije ili njezinih podataka u postavkama mobitela.</p>
 
-<h2>Mikrofon i glasovno odgovaranje</h2>
+<h2>Mikrofon i glas djeteta</h2>
+<p>Glasovno odgovaranje nije obvezno. Sve načine igre moguće je igrati dodirom.</p>
+<h3>Kada se mikrofon koristi</h3>
 <ul>
-  <li>Mikrofon se koristi samo kad je glasovno odgovaranje otključano i samo na kartici „Koliko je sati?”, kad dijete želi izgovoriti odgovor. Nikada ne radi u pozadini.</li>
-  <li>Aplikacija ne snima i ne sprema zvuk. Izgovoreno vrijeme pretvara u tekst usluga prepoznavanja govora koja je dio Androida (obično Googleova), a ne autor. Ta usluga može slati zvuk na obradu svojim poslužiteljima, prema pravilima svog davatelja (<a href="https://policies.google.com/privacy">Googleova politika privatnosti</a>).</li>
-  <li>Aplikacija iz tog razgovora dobiva samo tekst („tri sata i dvadeset minuta”), usporedi ga s točnim odgovorom i odmah ga zaboravi.</li>
-  <li>Mikrofon se može isključiti kvačicom na dnu ekrana ili u postavkama Androida.</li>
+  <li>Samo ako je glasovno odgovaranje otključano i ako je aplikaciji dano dopuštenje za mikrofon.</li>
+  <li>Na kartici „Koliko je sati?”, dok pitanje čeka odgovor.</li>
+  <li>Uz uključenu kvačicu „Mikrofon sluša sam” (uključena je od početka) slušanje počinje samo, bez pritiska na gumb. Može se pokrenuti i gumbom s mikrofonom.</li>
+  <li>Kad aplikacija prestane biti u prvom planu, prekida slušanje koje je sama pokrenula. Ne sluša u pozadini.</li>
+</ul>
+<h3>Tko obrađuje zvuk</h3>
+<ul>
+  <li>Govor u tekst ne pretvara aplikacija, nego usluga prepoznavanja govora instalirana na mobitelu. Najčešće je Googleova, ali može biti i usluga drugog davatelja. Ako jedna usluga ne odgovori, aplikacija pokušava s drugom, a na kraju može otvoriti sustavski prozor za govorni unos.</li>
+  <li><strong>Ta usluga može slati zvuk svojim poslužiteljima.</strong> Aplikacija ne zahtijeva obradu samo na uređaju.</li>
+  <li>Koliko dugo davatelj usluge čuva zvuk ili prepoznati tekst, za što ih koristi i kako se brišu, ovisi o njegovim pravilima i postavkama mobitela. Autor na to ne može utjecati. Za Googleove usluge vrijedi <a href="https://policies.google.com/privacy">Googleova politika privatnosti</a>.</li>
+</ul>
+<h3>Što radi aplikacija</h3>
+<ul>
+  <li>Aplikacija i autor ne snimaju i ne spremaju zvučne zapise.</li>
+  <li>Aplikacija od usluge dobiva tekst (npr. „tri sata i dvadeset minuta”). Koristi ga samo da ga prikaže i usporedi s točnim odgovorom. Ne sprema ga trajno i ne šalje ga autoru.</li>
+  <li>Glas se ne koristi za oglašavanje, izradu profila ni prepoznavanje osobe.</li>
+</ul>
+<h3>Za roditelje</h3>
+<ul>
+  <li>Prije nego što dopustite mikrofon, odlučite slažete li se s time da usluga govora obrađuje glas djeteta.</li>
+  <li>Automatsko slušanje isključuje se kvačicom „Mikrofon sluša sam”. Gumb s mikrofonom i tada radi.</li>
+  <li>Da aplikacija uopće ne pokreće slušanje, uskratite joj dopuštenje za mikrofon u postavkama Androida.</li>
+  <li>Dijete tijekom govora ne treba izgovarati imena ni druge osobne podatke.</li>
+  <li>Za pregled ili brisanje podataka koje je zadržao davatelj usluge govora koristite postavke i obrasce tog davatelja. Za pomoć se možete javiti autoru.</li>
 </ul>
 
 <h2>Kupnja</h2>
-<p>Glasovno odgovaranje otključava se jednokratnom kupnjom u aplikaciji. Plaćanje u cijelosti obavlja Google Play. Autor ne vidi niti sprema podatke o kartici ni o plaćanju, a aplikacija od Google Playa dobiva samo informaciju je li kupnja obavljena. Kupnju mora odobriti odrasla osoba: prije plaćanja traži se rješenje jednostavnog računskog zadatka namijenjenog roditeljima. Povrat novca i prava potrošača ostvaruju se prema uvjetima Google Playa.</p>
+<p>Glasovno odgovaranje otključava se jednokratnom kupnjom u aplikaciji. Plaćanje obavlja Google Play, uz korištenje Googleove biblioteke za naplatu ugrađene u aplikaciju. Autor kroz aplikaciju ne vidi podatke o kartici. Aplikacija od Google Playa dobiva podatke o kupnji potrebne da je potvrdi i otključa glas, a na uređaju pamti je li glas otključan. Kao prodavatelj, autor u Google Play Consoleu vidi podatke o narudžbama koje Google stavlja na raspolaganje. Google obrađuje podatke prema svojim pravilima. Prije pokretanja kupnje aplikacija traži rješenje računskog zadatka namijenjenog roditeljima. Povrat novca i prava potrošača ostvaruju se prema uvjetima Google Playa i primjenjivim propisima.</p>
 
 <h2>Internet</h2>
 <p>Aplikacija koristi internet za prepoznavanje govora i za Google Play. Slova (fontovi) igre ugrađena su u aplikaciju i ne učitavaju se s interneta. Ostalo u igri radi bez interneta.</p>
 
 <h2>Djeca</h2>
-<p>Aplikacija je izrađena za djecu i ne prikuplja osobne podatke djece. Ne sadrži oglase, vanjske poveznice za društvene mreže ni mogućnost komunikacije s drugim osobama.</p>
+<p>Aplikacija je namijenjena djeci i njihovim roditeljima. Ne sadrži oglase ni mogućnost komunikacije s drugim korisnicima. Gumb za politiku privatnosti otvara ovu stranicu izvan aplikacije.</p>
 
-<h2>Vaša prava</h2>
-<p>Budući da autor ne prikuplja osobne podatke, nema podataka koje bi trebalo pregledati, ispraviti ili obrisati. Za svako pitanje javite se na gornji e-mail.</p>
+<h2>Vaša prava i kontakt</h2>
+<p>Za pitanja o privatnosti ili zahtjev za pristup, ispravak ili brisanje podataka javite se na gornji e-mail. Podatke koje drže Google ili drugi davatelj usluge autor ne može sam izbrisati. Imate pravo podnijeti pritužbu nadležnom tijelu za zaštitu podataka (u Hrvatskoj: Agencija za zaštitu osobnih podataka, AZOP).</p>
 
 <h2>Izmjene</h2>
 <p>Ako se način rada aplikacije promijeni, ova će se politika ažurirati, a datum zadnje izmjene bit će naveden na vrhu stranice.</p>
